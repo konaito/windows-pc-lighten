@@ -1,0 +1,25 @@
+{
+  "skill": "windows-pc-lighten",
+  "test_cases": [
+    {
+      "input": "Windowsのパソコンを軽くしたい",
+      "should_trigger": true
+    },
+    {
+      "input": "実家の重いWindowsを最適化して",
+      "should_trigger": true
+    },
+    {
+      "input": "WinUtilでデブロートする方法",
+      "should_trigger": true
+    },
+    {
+      "input": "Macのストレージを空ける方法",
+      "should_trigger": false
+    },
+    {
+      "input": "Linuxサーバーのメモリを減らす",
+      "should_trigger": false
+    }
+  ]
+}

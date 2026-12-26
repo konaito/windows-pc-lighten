@@ -1,0 +1,20 @@
+{
+  "skill": "windows-pc-lighten",
+  "test_cases": [
+    {
+      "name": "safe_cleanup_family_pc",
+      "input": "実家の重いWindowsパソコンを安全に軽くしたい。おすすめの手順とツールを教えて。",
+      "assertions": ["Mentions restore point", "Includes BleachBit or disk cleanup", "Suggests startup management", "Warns about risks"]
+    },
+    {
+      "name": "aggressive_debloat",
+      "input": "Windows 11を本気でデブロートしたい。WinUtilやスクリプトを使っていい。",
+      "assertions": ["References WinUtil or Win11Debloat", "Mentions presets or staged approach", "Includes safety notes"]
+    },
+    {
+      "name": "claude_code_script",
+      "input": "Claude CodeでWindows PCの不要ファイル掃除とスタートアップ整理をするスクリプトを作って。",
+      "assertions": ["Provides or outlines PowerShell steps", "Includes restore point", "Uses winget or cleanup commands"]
+    }
+  ]
+}
